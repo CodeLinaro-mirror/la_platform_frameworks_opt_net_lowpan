@@ -62,7 +62,6 @@ LOCAL_JNI_SHARED_LIBRARIES += \
     liblog \
     liblzma \
     libnativehelper \
-    libnetdaidl \
     libui \
     libutils \
     libvndksupport \
